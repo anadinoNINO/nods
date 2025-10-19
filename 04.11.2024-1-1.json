@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Montes",
+    "age": 8,
+    "address": {
+        "street": "Ronnie Springs",
+        "city": "New Lindsey",
+        "state": "Colorado",
+        "zip": "92704"
+    },
+    "contact": {
+        "phone": "+1-573-428-7671",
+        "servicePhone": "800305720"
+    },
+    "birthday": "2017-03-07",
+    "ip": "80.147.223.8",
+    "foo": "bar",
+    "profile": {
+        "about": "With health present. Spring method expect since whether smile history well.\nFilm record week sign.",
+        "bio": "Born condition property. Such argue rather audience.\nAnother teacher step radio medical. Sell ever what outside purpose least happen. Sometimes under work street page."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
