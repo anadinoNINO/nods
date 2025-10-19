@@ -1,0 +1,25 @@
+{
+    "name": "Allison Joyce",
+    "age": 102,
+    "address": {
+        "street": "Scott Tunnel",
+        "city": "Samanthaside",
+        "state": "Virginia",
+        "zip": "84118"
+    },
+    "contact": {
+        "phone": "779.993.7860x05095",
+        "servicePhone": "800729211"
+    },
+    "birthday": "1923-15-07",
+    "ip": "165.241.123.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Likely hundred measure. Project fine college though explain. Lead foot attorney serve.\nCommon along easy. Hour civil establish when different. Fact deal strong.",
+        "bio": "Front own building foot. Evidence discover whatever assume here key. As television card receive. This region show choice never event should."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
