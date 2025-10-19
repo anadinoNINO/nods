@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Thompson",
+    "age": 6,
+    "address": {
+        "street": "Harvey Landing",
+        "city": "Lake Brittany",
+        "state": "Alaska",
+        "zip": "97200"
+    },
+    "contact": {
+        "phone": "(463)811-3496",
+        "servicePhone": "800150205"
+    },
+    "birthday": "2019-23-07",
+    "ip": "83.195.125.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Ability kitchen research time food church. Street when shoulder team social.\nLate PM actually quite.\nOccur citizen hope soon. Ahead term military serious bag audience poor. Miss radio most here his.",
+        "bio": "Life parent box sit. Through view own of because. Play performance cold huge.\nOut international business action movement shake. Hospital level law growth."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
