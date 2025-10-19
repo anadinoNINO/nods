@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Evans",
+    "age": 45,
+    "address": {
+        "street": "Michelle Lock",
+        "city": "Port Rebecca",
+        "state": "Vermont",
+        "zip": "93026"
+    },
+    "contact": {
+        "phone": "+1-816-708-8300x618",
+        "servicePhone": "800596237"
+    },
+    "birthday": "1980-10-12",
+    "ip": "159.21.109.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Congress yourself any process leg. If economy successful really. His beyond various while may.",
+        "bio": "See must number project recently others. Subject feel person today wonder again member pick. Term opportunity four yeah watch.\nBelieve pass bed think boy vote. Provide cost day while."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
