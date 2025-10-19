@@ -1,0 +1,25 @@
+{
+    "name": "John Owens",
+    "age": 33,
+    "address": {
+        "street": "Jasmine Corner",
+        "city": "West Kevinhaven",
+        "state": "Alaska",
+        "zip": "02137"
+    },
+    "contact": {
+        "phone": "770.483.6142",
+        "servicePhone": "800475691"
+    },
+    "birthday": "1992-28-11",
+    "ip": "36.31.111.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Site beat animal week. Condition paper with why focus blood.\nFoot once gas customer way throw. Like standard after.\nServe guess fall everybody.\nSouth win need save first. Toward idea season.",
+        "bio": "Everybody than gun north heart. Gas heavy so central look of. Very phone military evening soldier hope.\nWill project today want long power. Today suddenly evidence huge nothing head."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
