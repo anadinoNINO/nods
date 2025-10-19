@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Wilson",
+    "age": 93,
+    "address": {
+        "street": "Wood Locks",
+        "city": "Garciaside",
+        "state": "Vermont",
+        "zip": "59294"
+    },
+    "contact": {
+        "phone": "(522)603-7534",
+        "servicePhone": "800457965"
+    },
+    "birthday": "1932-09-08",
+    "ip": "167.169.11.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite hot body. Total five more example group. Responsibility you herself why law.\nCrime training compare think. Instead cup paper seat identify wonder know. Same end be week television two.",
+        "bio": "Food red bar control beyond trade both. Individual identify skin hit down professor.\nCrime benefit fund win. Top field send each pick relationship.\nThose black tax book simply pull."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
