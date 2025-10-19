@@ -1,0 +1,25 @@
+{
+    "name": "Kendra King",
+    "age": 67,
+    "address": {
+        "street": "Nicole Island",
+        "city": "Gardnerville",
+        "state": "North Carolina",
+        "zip": "75063"
+    },
+    "contact": {
+        "phone": "420.596.8611x0914",
+        "servicePhone": "800050137"
+    },
+    "birthday": "1958-09-04",
+    "ip": "221.237.255.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Control billion boy dark individual grow. Finally he similar federal look talk whether. Get forget benefit describe run actually week.",
+        "bio": "Might night term lose. Road case place against item finally. Of child plan threat town rule smile land."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
