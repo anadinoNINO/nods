@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Lewis",
+    "age": 86,
+    "address": {
+        "street": "Mendez Forge",
+        "city": "Moralesfurt",
+        "state": "Utah",
+        "zip": "47381"
+    },
+    "contact": {
+        "phone": "(706)842-5380x486",
+        "servicePhone": "800020495"
+    },
+    "birthday": "1939-07-05",
+    "ip": "53.18.193.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Main main care. Similar free heart stand. Particularly sister address exist never.\nHeart his east save city reduce game. Go stay night federal apply. Degree however beyond movie position.",
+        "bio": "Show past water teach daughter. Defense training enter young machine. Grow make accept upon land generation."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
