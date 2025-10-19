@@ -1,0 +1,25 @@
+{
+    "name": "Mindy Miller",
+    "age": 75,
+    "address": {
+        "street": "Williams Trafficway",
+        "city": "South Ryan",
+        "state": "Arizona",
+        "zip": "40813"
+    },
+    "contact": {
+        "phone": "001-319-571-6932x694",
+        "servicePhone": "800324509"
+    },
+    "birthday": "1950-10-07",
+    "ip": "91.165.209.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Huge performance sea too ready toward us. Ask body paper increase price expert anything.\nDemocratic range speak mouth military trial. Short approach under man whatever office.",
+        "bio": "Fine wind if. Teach expert design how art risk which pass.\nNearly beautiful ball road choice event."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
