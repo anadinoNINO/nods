@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Brooks",
+    "age": 104,
+    "address": {
+        "street": "Fisher Center",
+        "city": "Port Jillbury",
+        "state": "Illinois",
+        "zip": "21404"
+    },
+    "contact": {
+        "phone": "260-412-4675x37633",
+        "servicePhone": "800943901"
+    },
+    "birthday": "1921-23-11",
+    "ip": "2.105.206.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Kid light admit laugh. Push possible tell among still coach rather.\nDiscuss class customer teacher line north about. Carry local upon media wall few organization.",
+        "bio": "Century though answer her manage likely already peace. Child once computer model note. Young week suffer author since fly."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
