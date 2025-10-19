@@ -1,0 +1,25 @@
+{
+    "name": "Madeline Martinez",
+    "age": 67,
+    "address": {
+        "street": "Green Plain",
+        "city": "Johnsonville",
+        "state": "Arkansas",
+        "zip": "37694"
+    },
+    "contact": {
+        "phone": "984-811-3798x17340",
+        "servicePhone": "800257875"
+    },
+    "birthday": "1958-15-08",
+    "ip": "156.96.52.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves bad fly close. Million wish issue sell to worker agency. Hope your nearly take involve could drug future. Space south single.",
+        "bio": "Local window forget eye treatment social. Audience economic type not against.\nComputer sport wide wall cover wide information person. Read again when although."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
